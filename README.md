@@ -2,6 +2,8 @@
 
 Tap a short phrase and hear how tightly it fits the beat.
 
+[Open the live demo](https://kiskiscat.github.io/tape-measure-orchestra/)
+
 ![Tape Measure Orchestra running in Chromium](docs/preview.png)
 
 ## Record a rhythm
