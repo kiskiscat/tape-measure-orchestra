@@ -118,6 +118,7 @@ onBeforeUnmount(() => {
   border-bottom: 12px solid var(--accent);
   background: repeating-linear-gradient(90deg, transparent 0 17px, #8d9877 17px 18px);
   display: flex;
+  flex-wrap: wrap;
   align-items: end;
   gap: 4px;
   padding: 8px;
